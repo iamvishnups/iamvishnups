@@ -15,7 +15,7 @@
 ![MySQL 8](https://img.shields.io/badge/MySQL_8-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SBERT + FAISS + Gemini](https://img.shields.io/badge/SBERT_%2B_FAISS_%2B_Gemini-4285F4?style=flat-square&logo=google&logoColor=white)
 
-> **[Explore Live Portal ↗](https://iamvishnups.github.io/intelligent_alumni_networking/)** &nbsp;·&nbsp; **[Full Architecture & Overview →](https://github.com/iamvishnups/alumniconnect-ai)**
+> **[Explore Live Portal ↗](https://iamvishnups.github.io/intelligent_alumni_networking/)** &nbsp;·&nbsp; **[Full Architecture & Overview →](https://github.com/iamvishnups/alumniconnect-ai)** &nbsp;·&nbsp; **© 2026 Vishnu PS. All Rights Reserved.**
 
 **AlumniConnect AI** is a full-stack institutional mentorship and career intelligence platform connecting engineering students with 63+ verified alumni across leading technology companies (**Microsoft, Google, ServiceNow, Freshworks, Chargebee, GE Vernova, Citi, Trimble, and TCS**). It pairs a role-based React and Spring Boot application with a dedicated Python FastAPI AI microservice to deliver explainable semantic mentor matching, skill-gap diagnostics, personalized learning roadmaps, and future skill demand forecasting.
 
@@ -48,4 +48,6 @@
 
 ---
 
-© 2026 Vishnu PS. All Rights Reserved.
+### Copyright
+
+**© 2026 Vishnu PS. All Rights Reserved.**
