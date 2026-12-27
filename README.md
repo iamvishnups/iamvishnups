@@ -44,7 +44,7 @@
 - **Role-Based Three-Tier Architecture:** Dedicated **Student**, **Alumni**, and **Admin** portals backed by **Spring Boot 3.3 (Java 21)**, **Spring Security + JWT**, **MySQL 8**, and an isolated **FastAPI** inference service.
 - **End-to-End Institutional Workflows:** Verified alumni onboarding, mentorship requests, direct messaging channels, alumni-posted internships/referrals, and a community Achievements Hub.
 
-![AlumniConnect AI System Architecture](https://raw.githubusercontent.com/iamvishnups/alumniconnect-ai/main/assets/architecture.png)
+![AlumniConnect AI System Architecture](https://raw.githubusercontent.com/iamvishnups/alumniconnect-ai/main/assets/system-architecture.png)
 
 ---
 
